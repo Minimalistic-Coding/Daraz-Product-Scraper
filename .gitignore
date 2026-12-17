@@ -1,0 +1,6 @@
+.venv/
+chrome_profile/
+__pycache__/
+*.csv
+*.xlsx
+!sample_data/*.csv
